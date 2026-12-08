@@ -16,7 +16,7 @@
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,tailwind,mysql,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,tailwind,mysql,laravel,react,mongodb,git,github,vscode" />
 </p>
 
 ## 📂 Featured Projects
