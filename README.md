@@ -16,7 +16,7 @@
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,mysql,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,tailwind,mysql,git,github,vscode" />
 </p>
 
 ## 📂 Featured Projects
@@ -30,7 +30,7 @@
 ## 🤝 Connect with Me
 
 <p align="left">
-  <a href="YOUR_LINKEDIN_URL" target="_blank">
+  <a href="www.linkedin.com/in/reda711" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="YOUR_PORTFOLIO_URL" target="_blank">
@@ -44,8 +44,3 @@
   <img src="https://github-readme-stats.vercel.app/api?username=reda711&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
 </p>
 
-<!--
-Replace the placeholder URLs with your actual links.
-Verify the Mizan deployment URL and featured project details before publishing.
-The developer role and career objective are suggested descriptions.
--->
